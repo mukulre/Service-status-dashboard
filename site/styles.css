@@ -1,0 +1,268 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI', sans-serif;
+    background:#eef3f8;
+    padding:30px;
+    color:#1f2a44;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#f8fafc;
+    border:1px solid #cbd5e1;
+    border-radius:18px;
+    overflow:hidden;
+}
+
+/* Header */
+
+.dashboard-header{
+    background:#162947;
+    color:white;
+    padding:28px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.dashboard-header h1{
+    font-size:40px;
+    margin-bottom:5px;
+}
+
+.dashboard-header p{
+    font-size:18px;
+    color:#d4dde9;
+}
+
+.release-badge{
+    background:#35507e;
+    padding:12px 20px;
+    border-radius:10px;
+    font-weight:600;
+}
+
+/* Status Banner */
+
+.alert-banner{
+    margin:20px;
+    padding:14px 18px;
+    border:1px solid #d7b15a;
+    border-radius:10px;
+    background:#fff4d7;
+    color:#8a5a00;
+    font-size:24px;
+    font-weight:600;
+}
+
+.status-summary{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    padding:0 20px 20px;
+}
+
+.status-card{
+    padding:18px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-weight:600;
+}
+
+.status-card h2{
+    font-size:36px;
+}
+
+.operational-card{
+    background:#dff2e5;
+    color:#0f6b46;
+}
+
+.degraded-card{
+    background:#faedd1;
+    color:#9a6200;
+}
+
+.outage-card{
+    background:#f8dde2;
+    color:#af2640;
+}
+
+/* Sections */
+
+.card{
+    margin:20px;
+    padding:20px;
+    border:1px solid #cbd5e1;
+    border-radius:12px;
+    background:white;
+}
+
+.card h2{
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+/* Filter */
+
+.filter-container{
+    margin-bottom:15px;
+}
+
+.filter-container label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.filter-container select{
+    width:250px;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #94a3b8;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+thead{
+    background:#e5e7eb;
+}
+
+th,
+td{
+    text-align:left;
+    padding:14px;
+}
+
+tbody tr{
+    border-bottom:1px solid #dbe2ea;
+}
+
+.badge{
+    padding:6px 14px;
+    border-radius:20px;
+    font-weight:600;
+}
+
+.badge.operational{
+    background:#dff2e5;
+    color:#0f6b46;
+}
+
+.badge.degraded{
+    background:#faedd1;
+    color:#9a6200;
+}
+
+.badge.outage{
+    background:#f8dde2;
+    color:#af2640;
+}
+
+/* Form */
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 2fr;
+    gap:20px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group label{
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.form-group select,
+.form-group textarea{
+    padding:12px;
+    border:1px solid #94a3b8;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.form-group textarea{
+    min-height:120px;
+    resize:none;
+}
+
+button{
+    margin-top:20px;
+    background:#1f4a8a;
+    color:white;
+    border:none;
+    padding:13px 25px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#173d71;
+}
+
+/* Validation messages */
+
+#messageBox{
+    margin-top:15px;
+    font-weight:600;
+}
+
+.success{
+    color:#0f6b46;
+}
+
+.error{
+    color:#c62828;
+}
+
+/* Accessibility */
+
+select:focus,
+textarea:focus,
+button:focus{
+    outline:3px solid #2563eb;
+    outline-offset:2px;
+}
+
+/* Responsive */
+
+@media (max-width:768px){
+
+    .dashboard-header{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    .status-summary{
+        grid-template-columns:1fr;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    table{
+        display:block;
+        overflow-x:auto;
+    }
+}
