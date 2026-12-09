@@ -61,7 +61,7 @@
                 <select id="statusFilter">
                     <option value="all">All statuses</option>
                     <option value="Operational">Operational</option>
-                    <option value="Operational">Operational</option>
+                    <option value="Degraded">Degraded</option>
                     <option value="Outage">Outage</option>
                 </select>
             </div>
@@ -93,7 +93,7 @@
                     <tr data-status="Operational">
                         <td>Payments API</td>
                         <td>
-                            <span class="badge Operational">
+                            <span class="badge operational">
                                 Operational
                             </span>
                         </td>
@@ -176,6 +176,11 @@
             </form>
 
         </section>
+
+        <div class="status-card Degraded-card">
+  <strong>0</strong>
+  <span>Degraded</span>
+</div>
 
     </div>
 
